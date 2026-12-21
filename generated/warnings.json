@@ -116,7 +116,9 @@
       "Pemrograman/PHP/Framework/Laravel/Laravel.md -> []( Filament.md )",
       "Pemrograman/PHP/Framework/Laravel/Struktur Folder & File.md -> []( Routes%20Controller.md )",
       "Pemrograman/PHP/PHP.md -> []( Laravel.md )",
-      "Pemrograman/Python/Python Dasar/01_Python Dasar.md -> []( Python%20Advanced/02_Python%20Advanced.md )"
+      "Pemrograman/Python/Python Dasar/01_Python Dasar.md -> []( Python%20Advanced/02_Python%20Advanced.md )",
+      "Pemrograman/Vibe Coding/Vibe Coding.md -> []( 00.%20Seni%20Membuat%20Prompt.md )",
+      "Pemrograman/Vibe Coding/Vibe Coding.md -> []( 00.%20Ubah%20Ide%20Jadi%20Prototipe%20dengan%20Vibe%20Coding.md )"
     ],
     "missingImages": [
       "CyberSecurity/Cryptography/Modular Aritmathic/Quadratic Residues.md -> ![Residue.png]",
